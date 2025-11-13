@@ -1,0 +1,27 @@
+{
+  "name": "humaira-notesapp",
+  "version": "1.0.0",
+  "description": "Notes App menggunakan Notes API, Web Components, Fetch API, dan webpack",
+  "main": "src/index.js",
+  "scripts": {
+    "start-dev": "webpack serve --config webpack.config.js --mode development",
+    "build": "webpack --config webpack.config.js --mode production"
+  },
+  "keywords": [],
+  "author": "Firda Humaira",
+  "license": "MIT",
+  "devDependencies": {
+    "css-loader": "^6.8.1",
+    "html-loader": "^5.1.0",
+    "html-webpack-plugin": "^5.5.1",
+    "prettier": "^3.6.2",
+    "style-loader": "^3.3.3",
+    "webpack": "^5.88.2",
+    "webpack-cli": "^5.1.4",
+    "webpack-dev-server": "^4.15.1"
+  },
+  "dependencies": {
+    "animejs": "^3.2.2",
+    "sweetalert2": "^11.26.0"
+  }
+}
